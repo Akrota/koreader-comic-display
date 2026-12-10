@@ -1,30 +1,43 @@
+<div align="center">
+
+<img src="docs/icon.svg" width="112" alt="">
+
 # Comic Display für KOReader
 
-*English: [README.md](README.md)*
+**Comics, die auf Farb-E-Ink besser aussehen.**<br>
+Weniger Ghosting, dunkle Ränder und eine Uhr in der Ecke.
 
-<!-- lang-note -->
-*Funktioniert auf **Deutsch und Englisch**: Menüs und Texte richten sich nach der KOReader-Sprache.*
+![KOReader plugin](https://img.shields.io/badge/KOReader-plugin-2f6f4f) ![Version](https://img.shields.io/github/v/release/Akrota/koreader-comic-display?label=version&color=1f6feb) ![Downloads](https://img.shields.io/github/downloads/Akrota/koreader-comic-display/total?label=downloads&color=2ea043) ![License](https://img.shields.io/badge/license-MIT-8b949e)
 
-Ein KOReader-Plugin, mit dem Comics auf Farb-E-Ink besser aussehen. Es macht zwei Dinge, jedes mit eigenen Einstellungen:
+<a href="https://github.com/Akrota/koreader-comic-display/releases/latest/download/comicdisplay.koplugin.zip"><img src="docs/download-de.svg" height="46" alt="ZIP herunterladen"></a>
 
-- **Refresh gegen Ghosting:** Standardmäßig schaltet Comic Display beim Umblättern den Farbmodus des Bildschirms ein (schnell). Ein zweiter Voll-Refresh steht bereit, falls du ihn brauchst (sauber).
-- **Dunkle Ränder:** Füllt eine Seite den Bildschirm nicht ganz, wird der freie Rand daneben schwarz statt hell. So stehen dunkle Seiten nicht in einem hellen Rahmen.
+[**Installieren**](#installieren) · [**Problem melden**](../../issues) · [**English**](README.md)
 
-Beide teilen sich einen kurzen Blick auf jede Seite (Helligkeit, Farbe, Rand), die Seite wird also nur einmal gemessen.
+</div>
 
-- Es ändert keine KOReader-Dateien und übersteht deshalb Updates.
-- Es wirkt nur bei Comics (CBZ, CBR, CB7, CBT). PDF und DjVu lassen sich zuschalten, EPUBs bleiben unberührt.
+---
 
-## Bildschirmfotos
+## Was es macht
 
-*Die Bildschirmfotos zeigen die englische Oberfläche; in einem deutschen KOReader sind die Texte deutsch.*
+- **Weniger Ghosting.** Standardmäßig schnelles Dithering, bei Bedarf ein sauberer zweiter Refresh.
+- **Dunkle Ränder.** Der freie Rand neben dunklen Seiten wird schwarz, statt hell zu leuchten.
+- **Uhr in der Ecke.** Auf Wunsch, auch mit Akkustand.
+- **Nur für Comics.** CBZ, CBR, CB7 und CBT, auf Wunsch auch PDF und DjVu. EPUBs bleiben unberührt.
+- **Übersteht Updates.** Es ändert keine KOReader-Dateien.
+- **Deutsch und Englisch:** das Plugin richtet sich nach der Sprache von KOReader.
+
+<div align="center">
 
 <table>
-<tr><td align="center" valign="top" width="33%"><img src="docs/screenshots/menu.png" width="260" alt="Comic-Display-Menü"><br><sub>Comic-Display-Menü</sub></td><td align="center" valign="top" width="33%"><img src="docs/screenshots/refresh.png" width="260" alt="Refresh gegen Ghosting: Modus, Verzögerung, wie oft"><br><sub>Refresh gegen Ghosting: Modus, Verzögerung, wie oft</sub></td><td align="center" valign="top" width="33%"><img src="docs/screenshots/refresh-help.png" width="260" alt="Hilfetext: schneller gegen sauberer Refresh, Verzögerung, Turbo"><br><sub>Hilfetext: schneller gegen sauberer Refresh, Verzögerung, Turbo</sub></td></tr>
-<tr><td align="center" valign="top" width="33%"><img src="docs/screenshots/dark-borders.png" width="260" alt="Einstellungen für dunkle Ränder"><br><sub>Einstellungen für dunkle Ränder</sub></td><td align="center" valign="top" width="33%"><img src="docs/screenshots/dark-borders-help.png" width="260" alt="Hilfetext: schwarze Ränder, Automatik"><br><sub>Hilfetext: schwarze Ränder, Automatik</sub></td><td align="center" valign="top" width="33%"><img src="docs/screenshots/clock-settings.png" width="260" alt="Uhrzeit in der Ecke: Akku, Ecke, Stil, Größe"><br><sub>Uhrzeit in der Ecke: Akku, Ecke, Stil, Größe</sub></td></tr>
+<tr><td align="center" valign="top" width="33%"><img src="docs/screenshots/menu.png" width="260" alt="Comic-Display-Menü"><br><sub>Comic-Display-Menü</sub></td><td align="center" valign="top" width="33%"><img src="docs/screenshots/refresh.png" width="260" alt="Refresh gegen Ghosting: Modus, Verzögerung, wie oft"><br><sub>Refresh gegen Ghosting: Modus, Verzögerung, wie oft</sub></td><td align="center" valign="top" width="33%"><img src="docs/screenshots/dark-borders.png" width="260" alt="Einstellungen für dunkle Ränder"><br><sub>Einstellungen für dunkle Ränder</sub></td></tr>
 </table>
 
-## Refresh gegen Ghosting
+<sub>Die Bilder zeigen die englische Oberfläche. In einem deutschen KOReader sind die Texte deutsch.</sub>
+
+</div>
+
+<details>
+<summary><b>Refresh gegen Ghosting</b></summary>
 
 Auf Farb-E-Ink (zum Beispiel Kobo Libra Colour) bleiben bei Comics oft Reste der vorigen Seite sichtbar, selbst wenn KOReader bei jeder Seite voll auffrischt. Comic Display hat zwei Wege dagegen:
 
@@ -44,19 +57,19 @@ Nur für den Modus „Sauber“:
 
 Tipp für „Sauber“: KOReaders eigenes „Voll-Refresh bei jeder Seite“ kannst du wieder auf einen normalen Wert stellen, zum Beispiel alle 6 Seiten, dann blitzt der Bildschirm einmal pro Seite statt zweimal.
 
-## Dunkle Ränder
+</details>
+
+<details>
+<summary><b>Dunkle Ränder</b></summary>
 
 - **Automatisch: nur dunkle Seiten (experimentell)** (Standard: an). Der Rand wird schwarz, wenn die Seite selbst einen dunklen Rand hat oder das Bild bis an den Rand geht (Nachtszenen, schwarze Stege). Bei weißem Seitenrand nur, wenn die ganze Seite sehr dunkel ist. Helle Seiten behalten ihren hellen Rand. Eine kleine Pufferzone verhindert, dass es zwischen ähnlichen Seiten hin- und herspringt.
 - Ohne Automatik sind die Ränder auf jeder Seite schwarz.
 - Im Nachtmodus hält sich Comic Display heraus.
 
-## Installation
+</details>
 
-1. Die ZIP-Datei unter [Releases](../../releases) herunterladen und entpacken, oder dieses Projekt herunterladen.
-2. Den Ordner **`comicdisplay.koplugin`** in den `plugins`-Ordner von KOReader kopieren. Auf dem Kobo ist das `.adds/koreader/plugins/`.
-3. KOReader neu starten.
-
-## Einstellungen
+<details>
+<summary><b>Einstellungen</b></summary>
 
 Einen Comic öffnen, dann: oberes Menü → Werkzeug-Symbol → **Comic Display** (weit oben).
 
@@ -67,10 +80,45 @@ Einen Comic öffnen, dann: oberes Menü → Werkzeug-Symbol → **Comic Display*
 
 Jeder Bereich endet mit **„Wie funktioniert das?“**, einer kurzen Erklärung. Langes Drücken auf einen Eintrag zeigt seinen Hilfetext.
 
-## Passt gut zu
+</details>
+
+<details>
+<summary><b>Weitere Bildschirmfotos</b></summary>
+
+<table>
+<tr><td align="center" valign="top" width="33%"><img src="docs/screenshots/refresh-help.png" width="260" alt="Hilfetext: schneller gegen sauberer Refresh, Verzögerung, Turbo"><br><sub>Hilfetext: schneller gegen sauberer Refresh, Verzögerung, Turbo</sub></td><td align="center" valign="top" width="33%"><img src="docs/screenshots/dark-borders-help.png" width="260" alt="Hilfetext: schwarze Ränder, Automatik"><br><sub>Hilfetext: schwarze Ränder, Automatik</sub></td><td align="center" valign="top" width="33%"><img src="docs/screenshots/clock-settings.png" width="260" alt="Uhrzeit in der Ecke: Akku, Ecke, Stil, Größe"><br><sub>Uhrzeit in der Ecke: Akku, Ecke, Stil, Größe</sub></td></tr>
+</table>
+
+</details>
+
+## Installieren
+
+1. [**ZIP herunterladen**](https://github.com/Akrota/koreader-comic-display/releases/latest/download/comicdisplay.koplugin.zip) und entpacken. Ältere Versionen stehen unter [Releases](../../releases).
+2. Den Ordner **`comicdisplay.koplugin`** in den `plugins`-Ordner von KOReader kopieren. Auf dem Kobo ist das `.adds/koreader/plugins/`.
+3. KOReader neu starten.
+
+<details>
+<summary><b>Passt gut zu</b></summary>
 
 - [Comic Panel Zoom](https://github.com/Akrota/koreader-comic-panel-zoom): hat einen eigenen Refresh beim Panelwechsel.
 - [Comic Dual Page](https://github.com/Akrota/koreader-comic-dual-page): zwei Seiten nebeneinander im Querformat.
+
+</details>
+
+## Weitere KOReader-Plugins
+
+<table>
+<tr><td><a href="https://github.com/Akrota/koreader-comic-levels"><img src="https://raw.githubusercontent.com/Akrota/koreader-comic-levels/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-comic-levels"><b>Levels / Tonwerte</b></a><br>Tonwertkurve für Comics</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-comic-panel-zoom"><img src="https://raw.githubusercontent.com/Akrota/koreader-comic-panel-zoom/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-comic-panel-zoom"><b>Comic Panel Zoom</b></a><br>Panel-für-Panel-Ansicht (Fork von JorgeTheFox)</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-comic-dual-page"><img src="https://raw.githubusercontent.com/Akrota/koreader-comic-dual-page/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-comic-dual-page"><b>Comic Dual Page</b></a><br>Doppelseiten mit Erkennung (Fork von KORComic)</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-cbz-converter"><img src="https://raw.githubusercontent.com/Akrota/koreader-cbz-converter/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-cbz-converter"><b>CBZ Converter</b></a><br>Comics, PDF und EPUB auf dem Gerät in CBZ umwandeln</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-folder-to-series"><img src="https://raw.githubusercontent.com/Akrota/koreader-folder-to-series/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-folder-to-series"><b>Folder to series</b></a><br>Comic-Ordner zu Reihen mit Bandnummern</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-drive-library"><img src="https://raw.githubusercontent.com/Akrota/koreader-drive-library/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-drive-library"><b>Drive Library</b></a><br>Google Drive als Cloud-Bibliothek</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-story-recall"><img src="https://raw.githubusercontent.com/Akrota/koreader-story-recall/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-story-recall"><b>Story Recall</b></a><br>Spoilerfreier KI-Rückblick auf Bücher</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-guitar-tab-reader"><img src="https://raw.githubusercontent.com/Akrota/koreader-guitar-tab-reader/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-guitar-tab-reader"><b>Guitar Tab Reader</b></a><br>Gitarren-Tabs und Chords für E-Ink</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-wifi-while-charging"><img src="https://raw.githubusercontent.com/Akrota/koreader-wifi-while-charging/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-wifi-while-charging"><b>Wi-Fi while charging</b></a><br>WLAN anlassen, solange das Gerät lädt</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-zen-page-browser-gesture"><img src="https://raw.githubusercontent.com/Akrota/koreader-zen-page-browser-gesture/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-zen-page-browser-gesture"><b>Zen page browser gesture</b></a><br>Geste für den ZenOS-Seitenbrowser</td></tr>
+</table>
 
 ## Getestet auf
 
@@ -81,19 +129,6 @@ Kobo Libra Colour mit KOReader 2026.07.1 (auch mit ZenOS).
 Den Code hat vollständig **Claude** geschrieben, eine KI von Anthropic (in Claude Code). Der Inhaber dieses Projekts hatte die Idee, hat das Plugin auf einem Kobo getestet und Rückmeldungen gegeben, aber keinen Code geschrieben.
 
 Keine Gewährleistung und kein garantierter Support. Fehlermeldungen gern als [Issue](../../issues). Bitte `crash.log` aus dem KOReader-Ordner anhängen.
-
-## Weitere Plugins
-
-- [Levels / Tonwerte](https://github.com/Akrota/koreader-comic-levels): Tonwertkurve für Comics
-- [Comic Panel Zoom](https://github.com/Akrota/koreader-comic-panel-zoom): Panel-für-Panel-Ansicht (Fork von JorgeTheFox)
-- [Comic Dual Page](https://github.com/Akrota/koreader-comic-dual-page): Doppelseiten mit Erkennung (Fork von KORComic)
-- [CBZ Converter](https://github.com/Akrota/koreader-cbz-converter): Comics, PDF und EPUB auf dem Gerät in CBZ umwandeln
-- [Folder to series](https://github.com/Akrota/koreader-folder-to-series): Comic-Ordner zu Reihen mit Bandnummern
-- [Drive Library](https://github.com/Akrota/koreader-drive-library): Google Drive als Cloud-Bibliothek
-- [Story Recall](https://github.com/Akrota/koreader-story-recall): Spoilerfreier KI-Rückblick auf Bücher
-- [Guitar Tab Reader](https://github.com/Akrota/koreader-guitar-tab-reader): Gitarren-Tabs und Chords für E-Ink
-- [Wi-Fi while charging](https://github.com/Akrota/koreader-wifi-while-charging): WLAN anlassen, solange das Gerät lädt
-- [Zen page browser gesture](https://github.com/Akrota/koreader-zen-page-browser-gesture): Geste für den ZenOS-Seitenbrowser
 
 ## Lizenz
 
